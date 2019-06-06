@@ -1,7 +1,7 @@
 ## Purpose of vnet
 The vnet (Virtual NETwork) was introduced primarily to ensure that pion would work correctly over the various configurations of the network.
 
-Building such a test environment involving [different types of NATs](https://github.com/pion/webrtc/wiki/Network-Address-Translation) in the path and setting up STUN and TURN servers, with the integration of all permutations of these components in the real network is very hard and time-consuming.
+Building such a test environment involving [different types of NATs](https://github.com/pion/webrtc/wiki/Network-Address-Translation) in the path and setting up STUN and TURN servers, with all permutations of these components in the real network is very hard and time-consuming.
 
 The vnet wraps the network interface (the `net` package), which allows us to test pion modules on various network configurations, virtually built on memory, without having to physically prepare ICE servers and different types of NAT, so that all connectivity testing can be performed on our CI testing to efficient detect regressions as we update our code.
 
