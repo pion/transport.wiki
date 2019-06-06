@@ -7,7 +7,7 @@ The vnet wraps the network interface (the `net` package), which allows us to tes
 
 ## Requirements to vnet
 ### Do not add extra calls to the call stack
-We'd like to keep prod debugging/stack-traces as simple as possible. When vnet is disabled, calling threads should not add extra calls to the call stack with the only exception of a wrapper method in vnet.Net class, with a single if branch.
+We'd like to keep prod debugging/stack-traces as simple as possible. When vnet is disabled, calling threads should not add extra calls to the call stack with the only exception of a wrapper method in vnet.Net class, with [a single if branch](https://docs.google.com/presentation/d/1xnGAQGM6h1srCsmQkjSVtH9BBLn2cThoePydpD3nbPI).
 > We don't want users to debug and read pion/transport when fixing an issue for 'real world' Pion WebRTC usage.
 
 ### Allow enabling vnet from pion/webrtc's `SettingEngine`
