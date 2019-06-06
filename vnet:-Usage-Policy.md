@@ -11,7 +11,7 @@ We'd like to keep prod debugging/stack-traces as simple as possible. When vnet i
 > We don't want users to debug and read pion/transport when fixing an issue for 'real world' Pion WebRTC usage.
 
 ### Allow enabling vnet from pion/webrtc's `SettingEngine`
-The vnet MUST be disabled by default.  We should be able to enable it from `SettingEngine`, as root `switch`, so that all modules that call into net package will use vnet instead when it is enabled.
+The vnet MUST be disabled by default.  We should be able to enable it from `SettingEngine`, as a root "switch", so that all pion modules that depend on net package will use vnet instead when it is enabled.
 
 ## Usage Policy
 
